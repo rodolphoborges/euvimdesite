@@ -1,9 +1,9 @@
 {
  "fails": {
   "a1DEX6CLFEk": {
-   "n": 2,
+   "n": 3,
    "err": "defina BOLETIM_API_URL (BOLETIM_API_KEY só se o servidor exigir)"
   }
  },
- "lastRun": "2026-11-24T00:09:15Z"
+ "lastRun": "2026-12-01T02:49:28Z"
 }
