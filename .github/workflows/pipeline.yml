@@ -2,10 +2,6 @@ name: pipeline
 # Coleta dados do YouTube (3x/dia), gera o site com Astro + Pagefind e publica no GitHub Pages.
 # Também republica sozinho quando o robô de transcrição termina.
 on:
-  schedule:
-    - cron: '17 11 * * *'
-    - cron: '17 19 * * *'
-    - cron: '17 1 * * *'
   workflow_dispatch:
   push:
     branches: [main]
