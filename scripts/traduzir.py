@@ -6,7 +6,7 @@ Transcricoes (sidecars data/i18n/<lang>/transcripts/<id>.json) sao
 opt-in via --jobs por serem longas. So traduz o que mudou (hash md5) e
 retoma de onde parou (data/i18n-state.json). Sem dependencias.
 
-Uso:  TRADUTOR_URL=http://100.109.136.12:1234/v1 TRADUTOR_MODEL=qwen/qwen3-8b
+Uso:  TRADUTOR_URL=http://localhost:1234/v1 TRADUTOR_MODEL=qwen/qwen3-8b
       python scripts/traduzir.py --lang en --limit 50 [--jobs videos,boletins] [--dry-run]
 """
 from __future__ import annotations
@@ -27,7 +27,7 @@ CONFIG = ROOT / "config"
 OUT = ROOT / "data" / "i18n"
 STATE = ROOT / "data" / "i18n-state.json"
 
-URL = os.environ.get("TRADUTOR_URL", "http://100.109.136.12:1234/v1")
+URL = os.environ.get("TRADUTOR_URL", "http://localhost:1234/v1")
 MODEL = os.environ.get("TRADUTOR_MODEL", "qwen/qwen3-8b")
 TIMEOUT = int(os.environ.get("TRADUTOR_TIMEOUT", "300"))
 LANGNOME = {"en": "English", "es": "español"}
